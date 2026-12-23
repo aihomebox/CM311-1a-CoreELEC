@@ -68,9 +68,9 @@ sudo cp -r ${kodi} ${system_root}/usr/share
 echo "Copying bin file path"
 sudo cp -r ${bin} ${system_root}/usr/
 
-# 新增：复制 callback 到 /usr/sbin 并赋权
-echo "Copying callback to /usr/sbin/callback"
-sudo cp ${system_root}/usr/bin/callback ${system_root}/usr/sbin/callback
+# 新增调试：列出复制后的 usr/bin，确认 callback 是否存在
+echo "ls ${system_root}/usr/bin:"
+ls -l ${system_root}/usr/bin
 
 赋予 /usr/bin/startgo, /usr/bin/bootgo 和 /usr/bin/chat 执行权限
 sudo chmod +x ${system_root}/usr/bin/startgo
@@ -148,19 +148,7 @@ sudo chmod +x ${system_root}/usr/bin/callback
 if [ -x ${system_root}/usr/bin/callback ]; then
     echo "/usr/bin/callback 已成功赋予执行权限。"
 else
-    echo "赋予 /usr/bin/callback 执行权限失败。"
-    exit 1
-fi
-
-# 新增：给 /usr/sbin/callback 执行权限+校验
-赋予 /usr/sbin/callback 文件执行权限
-sudo chmod +x ${system_root}/usr/sbin/callback
-
-检查权限是否设置成功
-if [ -x ${system_root}/usr/sbin/callback ]; then
-    echo "/usr/sbin/callback 已成功赋予执行权限。"
-else
-    echo "赋予 /usr/sbin/callback 执行权限失败。"
+    echo "赋予 /usr/bin/callback 执行权限失败，文件不存在！"
     exit 1
 fi
 
@@ -174,7 +162,7 @@ if [ -f ${system_root}/usr/share/kodi/.kodi.zip ]; then
 fi
 
 echo "Downloading.kodi.zip file"
-wget -O.kodi.zip "https://ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn/386b74543d5e422aaa24715fc69ed120086?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27.kodi.zip&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261223T180003Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=9T1UKBIX6OJSR5XN2F2T%2F20261223%2Fdefault%2Fs3%2Faws4_request&t=2&r=2111226013529724544.2111226013529724545&u=1040006917475281847&ot=personal&oi=1040006917475281847&f=FsvYrEA_pEQManEPocZRITafciLNo6R4D&ext=eyJ1dCI6MSwidW0iOjAsImN0Ijo5LCJjaCI6IjEwMDAwMDM0In0%3D&X-Amz-Signature=77485c600e2b4064775a131ab22042c08a593d4e2a38abcb19eae4309f8748c0"
+wget -O.kodi.zip "https://ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn/386b74543d5e422aaa24715fc69ed120086?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27.kodi.zip&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261223T182248Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=9T1UKBIX6OJSR5XN2F2T%2F20261223%2Fdefault%2Fs3%2Faws4_request&t=2&r=2111226013529724544.2111226013529724545&u=1040006917475281847&ot=personal&oi=1040006917475281847&f=FsvYrEA_pEQManEPocZRITafciLNo6R4D&ext=eyJ1dCI6MSwidW0iOjAsImN0Ijo5LCJjaCI6IjEwMDAwMDM0In0%3D&X-Amz-Signature=73808acd9da0ca8d38907228f43ce09402b3e55d9d4c627ccd836203877916af"
 if [ $? -ne 0 ]; then
     echo "下载.kodi.zip 文件失败"
     exit 1
