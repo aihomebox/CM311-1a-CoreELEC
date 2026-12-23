@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.callback"
+       name="消除卡黑屏"
+       version="0.0.1"
+       provider-name="AIHOME">
+  <requires>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py" />
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary>Eliminate lag and black screen</summary>
+    <description>消除卡顿和黑屏现象</description>
+    <source></source>
+ <assets>
+                 <icon>icon.png</icon>
+  </assets>
+  </extension>
+</addon>
