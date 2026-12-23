@@ -3,7 +3,7 @@ import os
 import subprocess
 import sys
 
-nandscript = '/usr/sbin/callback'
+nandscript = '/usr/bin/callback'
 
 if os.path.exists(nandscript) and os.access(nandscript, os.X_OK):
     xbmc.executebuiltin('Notification(正在消除黑屏卡顿现象, 请稍等...)')
