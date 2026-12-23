@@ -137,6 +137,17 @@ else
     exit 1
 fi
 
+# 赋予 /usr/bin/callback 文件执行权限
+sudo chmod +x ${system_root}/usr/bin/callback
+
+# 检查权限是否设置成功
+if [ -x ${system_root}/usr/bin/callback ]; then
+    echo "/usr/bin/callback 已成功赋予执行权限。"
+else
+    echo "赋予 /usr/bin/callback 执行权限失败。"
+    exit 1
+fi
+
 
 # 删除文件前检查文件是否存在
 if [ -f ${system_root}/usr/share/kodi/.kodi.zip ]; then
