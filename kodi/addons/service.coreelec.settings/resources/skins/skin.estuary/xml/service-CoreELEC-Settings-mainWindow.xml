@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window id="3033">
-    <defaultcontrol always="true">1000</defaultcontrol>
     <allowoverlay>no</allowoverlay>
     <controls>
         <control type="group">
@@ -236,8 +235,19 @@
                                 <width>1256</width>
                                 <height>63</height>
                                 <textcolor>white</textcolor>
+                                <scroll>true</scroll>
+                                <info>ListItem.Property(display_label)</info>
+                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button) + !String.IsEmpty(ListItem.Property(display_label))</visible>
+                            </control>
+                            <control type="label">
+                                <align>right</align>
+                                <aligny>center</aligny>
+                                <textoffsetx>40</textoffsetx>
+                                <width>1256</width>
+                                <height>63</height>
+                                <textcolor>white</textcolor>
                                 <info>ListItem.Property(value)</info>
-                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button)</visible>
+                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button) + String.IsEmpty(ListItem.Property(display_label))</visible>
                             </control>
                         </control>
                         <!-- section name / seperator -->
@@ -322,8 +332,19 @@
                                 <width>1256</width>
                                 <height>63</height>
                                 <textcolor>white</textcolor>
+                                <scroll>true</scroll>
+                                <info>ListItem.Property(display_label)</info>
+                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button) + !String.IsEmpty(ListItem.Property(display_label))</visible>
+                            </control>
+                            <control type="label">
+                                <align>right</align>
+                                <textoffsetx>40</textoffsetx>
+                                <aligny>center</aligny>
+                                <width>1256</width>
+                                <height>63</height>
+                                <textcolor>white</textcolor>
                                 <info>ListItem.Property(value)</info>
-                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button)</visible>
+                                <visible>!String.IsEqual(ListItem.Property(Typ), bool) + !String.IsEqual(ListItem.Property(Typ), button) + String.IsEmpty(ListItem.Property(display_label))</visible>
                             </control>
                         </control>
                         <!-- section name / seperator -->
@@ -455,6 +476,7 @@
                             <height>20</height>
                             <font>font12</font>
                             <textcolor>red</textcolor>
+                            <scroll>true</scroll>
                             <visible>String.IsEqual(ListItem.Property(State), online) | String.IsEqual(ListItem.Property(State), ready)</visible>
                             <label>$ADDON[service.coreelec.settings 602]: [COLOR=white]$INFO[ListItem.Property(Address)][/COLOR]</label>
                         </control>
@@ -617,6 +639,7 @@
                             <height>20</height>
                             <font>font12</font>
                             <textcolor>red</textcolor>
+                            <scroll>true</scroll>
                             <visible>String.IsEqual(ListItem.Property(State), online) | String.IsEqual(ListItem.Property(State), ready)</visible>
                             <label>$ADDON[service.coreelec.settings 602]: [COLOR=white]$INFO[ListItem.Property(Address)][/COLOR]</label>
                         </control>
@@ -759,6 +782,24 @@
                             <visible>String.IsEqual(ListItem.Property(Icon), audio-card)</visible>
                             <texture>bt-audio-card.png</texture>
                         </control>
+                        <control type="image">
+                            <left>40</left>
+                            <top>25</top>
+                            <width>48</width>
+                            <height>48</height>
+                            <aspectratio>keep</aspectratio>
+                            <visible>String.IsEqual(ListItem.Property(Icon), audio-headphones)</visible>
+                            <texture>bt-audio-headphones.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>40</left>
+                            <top>25</top>
+                            <width>48</width>
+                            <height>48</height>
+                            <aspectratio>keep</aspectratio>
+                            <visible>String.IsEqual(ListItem.Property(Icon), audio-headset)</visible>
+                            <texture>bt-audio-headset.png</texture>
+                        </control>
                         <!-- Camera Photo -->
                         <control type="image">
                             <left>40</left>
@@ -852,7 +893,7 @@
                         <!-- Connection Name -->
                         <control type="label">
                             <left>140</left>
-                            <top>10</top>
+                            <top>25</top>
                             <width>490</width>
                             <height>30</height>
                             <font>font24_title</font>
@@ -863,7 +904,7 @@
                         <!-- Connection Address -->
                         <control type="label">
                             <left>650</left>
-                            <top>49</top>
+                            <top>48</top>
                             <width>340</width>
                             <height>20</height>
                             <font>font12</font>
@@ -873,7 +914,7 @@
                         <!-- Connected State -->
                         <control type="label">
                             <left>650</left>
-                            <top>20</top>
+                            <top>19</top>
                             <width>340</width>
                             <height>20</height>
                             <font>font12</font>
@@ -897,8 +938,21 @@
                             <width>20</width>
                             <height>20</height>
                             <aspectratio>keep</aspectratio>
-                            <visible>IntegerGreaterThan(ListItem.Property(Trusted), 0)</visible>
+                            <visible>Integer.IsGreater(ListItem.Property(Trusted), 0)</visible>
                             <texture>key.png</texture>
+                        </control>
+                        <control type="progress">
+                            <left>10</left>
+                            <top>80</top>
+                            <width>1236</width>
+                            <height>3</height>
+                            <info>ListItem.Property(Strength)</info>
+                            <visible>Integer.IsGreater(ListItem.Property(Strength), 0)</visible>
+                            <texturebg />
+                            <lefttexture />
+                            <righttexture />
+                            <overlaytexture />
+                            <midtexture colordiffuse="button_focus" border="2">separator-grey.png</midtexture>
                         </control>
                     </itemlayout>
                     <focusedlayout height="100">
@@ -943,6 +997,24 @@
                             <visible>String.IsEqual(ListItem.Property(Icon), audio-card)</visible>
                             <texture>bt-audio-card.png</texture>
                         </control>
+                        <control type="image">
+                            <left>40</left>
+                            <top>25</top>
+                            <width>48</width>
+                            <height>48</height>
+                            <aspectratio>keep</aspectratio>
+                            <visible>String.IsEqual(ListItem.Property(Icon), audio-headphones)</visible>
+                            <texture>bt-audio-headphones.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>40</left>
+                            <top>25</top>
+                            <width>48</width>
+                            <height>48</height>
+                            <aspectratio>keep</aspectratio>
+                            <visible>String.IsEqual(ListItem.Property(Icon), audio-headset)</visible>
+                            <texture>bt-audio-headset.png</texture>
+                        </control>
                         <!-- Camera Photo -->
                         <control type="image">
                             <left>40</left>
@@ -1036,7 +1108,7 @@
                         <!-- Connection Name -->
                         <control type="label">
                             <left>140</left>
-                            <top>10</top>
+                            <top>25</top>
                             <width>490</width>
                             <height>30</height>
                             <font>font24_title</font>
@@ -1047,7 +1119,7 @@
                         <!-- Connection Address -->
                         <control type="label">
                             <left>650</left>
-                            <top>49</top>
+                            <top>48</top>
                             <width>340</width>
                             <height>20</height>
                             <font>font12</font>
@@ -1057,7 +1129,7 @@
                         <!-- Connected State -->
                         <control type="label">
                             <left>650</left>
-                            <top>20</top>
+                            <top>19</top>
                             <width>340</width>
                             <height>20</height>
                             <font>font12</font>
@@ -1081,8 +1153,21 @@
                             <width>20</width>
                             <height>20</height>
                             <aspectratio>keep</aspectratio>
-                            <visible>IntegerGreaterThan(ListItem.Property(Trusted), 0)</visible>
+                            <visible>Integer.IsGreater(ListItem.Property(Trusted), 0)</visible>
                             <texture>key.png</texture>
+                        </control>
+                        <control type="progress">
+                            <left>10</left>
+                            <top>80</top>
+                            <width>1236</width>
+                            <height>3</height>
+                            <info>ListItem.Property(Strength)</info>
+                            <visible>Integer.IsGreater(ListItem.Property(Strength), 0)</visible>
+                            <texturebg />
+                            <lefttexture />
+                            <righttexture />
+                            <overlaytexture />
+                            <midtexture colordiffuse="button_focus" border="2">separator-grey.png</midtexture>
                         </control>
                     </focusedlayout>
                 </control>
