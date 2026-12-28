@@ -1,5 +1,5 @@
 # Kodi Media Center language file
-# Addon Name: AIHOME Configuration
+# Addon Name: CoreELEC Configuration
 # Addon id: service.coreelec.settings
 # Addon Provider: CoreELEC
 msgid ""
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgctxt "#600"
-msgid "AIHOME Settings"
+msgid "CoreELEC Settings"
 msgstr ""
 
 msgctxt "#601"
@@ -81,7 +81,7 @@ msgid "Configure updates"
 msgstr ""
 
 msgctxt "#710"
-msgid "Configure the Hostname of your AIHOME system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
+msgid "Configure the Hostname of your CoreELEC system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
 msgstr ""
 
 msgctxt "#711"
@@ -97,7 +97,7 @@ msgid "Configure the physical keyboard type"
 msgstr ""
 
 msgctxt "#714"
-msgid "AIHOME can be configured for automatic or manual updates. Automatic updates are available on stable releases and stable release candidates. Automatic update self-disables on beta and development builds"
+msgid "CoreELEC can be configured for automatic or manual updates. Automatic updates are available on stable releases and stable release candidates. Automatic update self-disables on beta and development builds"
 msgstr ""
 
 msgctxt "#715"
@@ -125,7 +125,7 @@ msgid "Send CoreELEC debug info without logs to https://paste.coreelec.org, and 
 msgstr ""
 
 msgctxt "#722"
-msgid "Create a tar archive containing all AIHOME and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
+msgid "Create a tar archive containing all CoreELEC and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
 msgstr ""
 
 msgctxt "#723"
@@ -133,11 +133,11 @@ msgid "Restore a tar archive backup previously created using the backup option a
 msgstr ""
 
 msgctxt "#724"
-msgid "[COLOR FF00FF00]SOFT RESET[/COLOR]\nPermanently reset AIHOME configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
+msgid "[COLOR FF00FF00]SOFT RESET[/COLOR]\nPermanently reset CoreELEC configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
 msgstr ""
 
 msgctxt "#725"
-msgid "[COLOR FFFF0000]HARD RESET[/COLOR]\nPermanently reset AIHOME and Kodi configuration to defaults (everything in your storage partition will be deleted)"
+msgid "[COLOR FFFF0000]HARD RESET[/COLOR]\nPermanently reset CoreELEC and Kodi configuration to defaults (everything in your storage partition will be deleted)"
 msgstr ""
 
 msgctxt "#726"
@@ -217,11 +217,11 @@ msgid "Set the password for SSH"
 msgstr ""
 
 msgctxt "#747"
-msgid "Enable a PIN for AIHOME Settings access"
+msgid "Enable a PIN for CoreELEC Settings access"
 msgstr ""
 
 msgctxt "#748"
-msgid "Change the PIN Lock for AIHOME Settings access"
+msgid "Change the PIN Lock for CoreELEC Settings access"
 msgstr ""
 
 msgctxt "#749"
@@ -233,7 +233,7 @@ msgid "750"
 msgstr ""
 
 msgctxt "#751"
-msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to AIHOME."
+msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to CoreELEC."
 msgstr ""
 
 msgctxt "#752"
@@ -289,7 +289,7 @@ msgid "Checking for a new version will submit the installed Distribution, Projec
 msgstr ""
 
 msgctxt "#773"
-msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the AIHOME device connection context menu."
+msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the CoreELEC device connection context menu."
 msgstr ""
 
 msgctxt "#774"
@@ -298,6 +298,14 @@ msgstr ""
 
 msgctxt "#775"
 msgid "Automatic change audio output to PULSE when a audio device get connected"
+msgstr ""
+
+msgctxt "#776"
+msgid "Show notification when a Bluetooth device connects or disconnects (excludes remotes and game controllers)"
+msgstr ""
+
+msgctxt "#777"
+msgid "Specify which audio device to restore when Bluetooth disconnects. Leave empty to auto-detect. Example: ALSA: AML-AUGESOUND, HDMI"
 msgstr ""
 
 msgctxt "#780"
@@ -393,7 +401,7 @@ msgid "Set to ON to enable service"
 msgstr ""
 
 msgctxt "#910"
-msgid "Set to ON to send invitation to the AIHOME developers for remote debugging"
+msgid "Set to ON to send invitation to the CoreELEC developers for remote debugging"
 msgstr ""
 
 msgctxt "#911"
@@ -402,6 +410,10 @@ msgstr ""
 
 msgctxt "#912"
 msgid "Forum username to identify the connection"
+msgstr ""
+
+msgctxt "#913"
+msgid "Experimental. Enable UAS for USB storage (higher queue depth, lower latency, better concurrency). Applied at the next reboot. Some USB-SATA/NVMe bridges and cheap flash drives misbehave under UAS. To keep a specific device on BOT (standard) mode, add its lsusb VID:PID to /storage/.config/uas-blacklist.txt, one per line, and reboot. Full recovery if a drive becomes unusable: SSH in and run rm /storage/.config/uas.enabled && reboot. Do not enable on systems booting from a problematic USB stick."
 msgstr ""
 
 
@@ -670,7 +682,7 @@ msgid "Edit"
 msgstr ""
 
 msgctxt "#32180"
-msgid "Would you like to update AIHOME now?"
+msgid "Would you like to update CoreELEC now?"
 msgstr ""
 
 msgctxt "#32181"
@@ -722,11 +734,11 @@ msgid "PIN lock"
 msgstr ""
 
 msgctxt "#32193"
-msgid "Enable AIHOME Settings PIN Lock"
+msgid "Enable CoreELEC Settings PIN Lock"
 msgstr ""
 
 msgctxt "#32194"
-msgid "Change AIHOME Settings PIN Lock"
+msgid "Change CoreELEC Settings PIN Lock"
 msgstr ""
 
 msgctxt "#32196"
@@ -846,15 +858,15 @@ msgid "Error - PIN codes did not match!"
 msgstr ""
 
 msgctxt "#32229"
-msgid "AIHOME Settings PIN lock not set.[CR][CR]Please try again."
+msgid "CoreELEC Settings PIN lock not set.[CR][CR]Please try again."
 msgstr ""
 
 msgctxt "#32230"
-msgid "AIHOME Settings PIN lock set."
+msgid "CoreELEC Settings PIN lock set."
 msgstr ""
 
 msgctxt "#32231"
-msgid "Your AIHOME Settings PIN lock has been set to:"
+msgid "Your CoreELEC Settings PIN lock has been set to:"
 msgstr ""
 
 msgctxt "#32232"
@@ -862,7 +874,7 @@ msgid "Error - PIN code not 4 digits!"
 msgstr ""
 
 msgctxt "#32233"
-msgid "AIHOME Settings Locked[CR]Enter 4 digit PIN"
+msgid "CoreELEC Settings Locked[CR]Enter 4 digit PIN"
 msgstr ""
 
 msgctxt "#32234"
@@ -878,7 +890,7 @@ msgid "You have entered an incorrect PIN too many times.[CR][CR]You will need to
 msgstr ""
 
 msgctxt "#32237"
-msgid "AIHOME Settings Locked!"
+msgid "CoreELEC Settings Locked!"
 msgstr ""
 
 msgctxt "#32238"
@@ -894,7 +906,7 @@ msgid "Wireless Regulatory Domain"
 msgstr ""
 
 msgctxt "#32300"
-msgid "Welcome to AIHOME"
+msgid "Welcome to CoreELEC"
 msgstr ""
 
 msgctxt "#32301"
@@ -902,7 +914,7 @@ msgid "Welcome"
 msgstr ""
 
 msgctxt "#32302"
-msgid "This wizard will guide you through the process of setting up your new AIHOME installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > AIHOME Settings."
+msgid "This wizard will guide you through the process of setting up your new CoreELEC installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > CoreELEC Settings."
 msgstr ""
 
 msgctxt "#32303"
@@ -910,7 +922,7 @@ msgid "Next"
 msgstr ""
 
 msgctxt "#32304"
-msgid "To be identified easily on the network, your new AIHOME machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
+msgid "To be identified easily on the network, your new CoreELEC machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
 msgstr ""
 
 msgctxt "#32305"
@@ -918,7 +930,7 @@ msgid "Networking"
 msgstr ""
 
 msgctxt "#32306"
-msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, AIHOME needs to be connected the Internet.[CR][CR]An Internet connection is also required for AIHOME to automatically update itself."
+msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, CoreELEC needs to be connected the Internet.[CR][CR]An Internet connection is also required for CoreELEC to automatically update itself."
 msgstr ""
 
 msgctxt "#32307"
@@ -942,11 +954,11 @@ msgid "Sharing and Remote Access"
 msgstr ""
 
 msgctxt "#32312"
-msgid "AIHOME also supports SSH for remote access. This is for advanced users who wish to interact with AIHOME's underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]coreelec[/COLOR]."
+msgid "CoreELEC also supports SSH for remote access. This is for advanced users who wish to interact with CoreELEC's underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]coreelec[/COLOR]."
 msgstr ""
 
 msgctxt "#32313"
-msgid "In order to share your files between your computers AIHOME has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
+msgid "In order to share your files between your computers CoreELEC has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
 msgstr ""
 
 msgctxt "#32316"
@@ -958,7 +970,7 @@ msgid "Thank you"
 msgstr ""
 
 msgctxt "#32318"
-msgid "Your AIHOME installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]AIHOME is developed by a dedicated team of developers who work purely in their spare time.[CR][CR]Finally, we hope you enjoy using AIHOME as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
+msgid "Your CoreELEC installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]CoreELEC is developed by a dedicated team of developers who work purely in their spare time.[CR][CR]Finally, we hope you enjoy using CoreELEC as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
 msgstr ""
 
 msgctxt "#32319"
@@ -978,7 +990,7 @@ msgid "Reset System Settings to defaults"
 msgstr ""
 
 msgctxt "#32325"
-msgid "Reset AIHOME to defaults"
+msgid "Reset CoreELEC to defaults"
 msgstr ""
 
 msgctxt "#32326"
@@ -1042,7 +1054,7 @@ msgid "Check for updates now:"
 msgstr ""
 
 msgctxt "#32363"
-msgid "AIHOME"
+msgid "CoreELEC"
 msgstr ""
 
 msgctxt "#32364"
@@ -1162,7 +1174,7 @@ msgid "** SAFE MODE! ** SAFE MODE! ** SAFE MODE! **"
 msgstr ""
 
 msgctxt "#32394"
-msgid "AIHOME has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://discourse.coreelec.org if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > CoreELEC > System > Submit Log."
+msgid "CoreELEC has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://discourse.coreelec.org if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > CoreELEC > System > Submit Log."
 msgstr ""
 
 msgctxt "#32395"
@@ -1195,6 +1207,42 @@ msgstr ""
 
 msgctxt "#32402"
 msgid "Switch audio device on connection"
+msgstr ""
+
+msgctxt "#32403"
+msgid "Show connection notifications"
+msgstr ""
+
+msgctxt "#32404"
+msgid "Restore audio device (optional)"
+msgstr ""
+
+msgctxt "#32410"
+msgid "Logging"
+msgstr ""
+
+msgctxt "#32411"
+msgid "Use Persistent Logs"
+msgstr ""
+
+msgctxt "#32412"
+msgid "Use Persistent Journal and Log files instead of default volatile ones. Reboot to apply changes."
+msgstr ""
+
+msgctxt "#32413"
+msgid "Journal Size"
+msgstr ""
+
+msgctxt "#32414"
+msgid "Set max. size of persistent journal. Reboot to apply changes."
+msgstr ""
+
+msgctxt "#32415"
+msgid "Disable journald Rate Limit"
+msgstr ""
+
+msgctxt "#32416"
+msgid "Reboot to apply changes."
 msgstr ""
 
 msgctxt "#32500"
@@ -1271,6 +1319,7 @@ msgstr ""
 
 msgctxt "#32524"
 msgid "Idle Time"
+msgstr ""
 
 msgctxt "#32525"
 msgid "eMMC Speed Mode"
@@ -1314,6 +1363,10 @@ msgstr ""
 
 msgctxt "#32535"
 msgid "Smartchip WiFi Driver"
+msgstr ""
+
+msgctxt "#32536"
+msgid "USB Attached SCSI (UAS)"
 msgstr ""
 
 
@@ -1387,11 +1440,11 @@ msgid "Enable terminal sharing"
 msgstr ""
 
 msgctxt "#33527"
-msgid "Send invitation to AIHOME developers"
+msgid "Send invitation to CoreELEC developers"
 msgstr ""
 
 msgctxt "#33528"
-msgid "Hint: enable this option only when requested by team AIHOME"
+msgid "Hint: enable this option only when requested by team CoreELEC"
 msgstr ""
 
 msgctxt "#33529"
@@ -1402,10 +1455,6 @@ msgctxt "#33530"
 msgid "Connection name"
 msgstr ""
 
-msgctxt "#324011"
-msgid "Clear CD2 account password"
-msgstr "Clear CD2 account password"
-
-msgctxt "#324012"
-msgid "After forgetting the username or password, use this function to clear the CD2 account and password."
-msgstr "After forgetting the username or password, use this function to clear the CD2 account and password."
+msgctxt "#33531"
+msgid "UAS setting changed.[CR]A reboot is required for the new setting to take effect."
+msgstr ""
