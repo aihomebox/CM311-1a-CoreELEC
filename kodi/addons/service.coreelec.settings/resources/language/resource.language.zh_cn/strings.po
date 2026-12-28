@@ -1,5 +1,5 @@
 # Kodi Media Center language file
-# Addon Name: CoreELEC Configuration
+# Addon Name: @DISTRONAME@ Configuration
 # Addon id: service.coreelec.settings
 # Addon Provider: CoreELEC
 msgid ""
@@ -17,8 +17,8 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 msgctxt "#600"
-msgid "CoreELEC Settings"
-msgstr "CoreELEC 设置"
+msgid "@DISTRONAME@ Settings"
+msgstr "@DISTRONAME@ 设置"
 
 msgctxt "#601"
 msgid "Interface"
@@ -89,8 +89,8 @@ msgid "Configure updates"
 msgstr "配置更新"
 
 msgctxt "#710"
-msgid "Configure the Hostname of your CoreELEC system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
-msgstr "配置CoreELEC 系统的主机名。 这将用于Windows中的HTPC \\\\主机名和Mac OS Finder中的SMB服务器名称"
+msgid "Configure the Hostname of your @DISTRONAME@ system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
+msgstr "配置@DISTRONAME@ 系统的主机名。 这将用于Windows中的HTPC \\\\主机名和Mac OS Finder中的SMB服务器名称"
 
 msgctxt "#711"
 msgid "Configure the 1st keyboard software layout"
@@ -105,8 +105,8 @@ msgid "Configure the physical keyboard type"
 msgstr "配置物理键盘类型"
 
 msgctxt "#714"
-msgid "CoreELEC can be configured for automatic or manual updates. Automatic updates are available on stable releases and stable release candidates. Automatic update self-disables on beta and development builds"
-msgstr "CoreELEC 可以配置为自动或手动更新。 自动更新可用于稳定版本和稳定版本候选版本。 自动更新在测试版和开发版本上自行禁用"
+msgid "@DISTRONAME@ can be configured for automatic or manual updates. Automatic updates are available on stable releases and stable release candidates. Automatic update self-disables on beta and development builds"
+msgstr "@DISTRONAME@ 可以配置为自动或手动更新。 自动更新可用于稳定版本和稳定版本候选版本。 自动更新在测试版和开发版本上自行禁用"
 
 msgctxt "#715"
 msgid "Set to ON and an on-screen notification will be displayed when a new update is available"
@@ -129,8 +129,8 @@ msgid "Send CoreELEC debug info without logs to https://paste.coreelec.org, and 
 msgstr "向https://paste.coreelec.org发送不带日志的CoreELEC调试信息，并显示短链接"
 
 msgctxt "#722"
-msgid "Create a tar archive containing all CoreELEC and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
-msgstr "创建一个包含所有CoreELEC和Kodi配置设置，数据库和缩略图内容的tar归档文件。 备份文件将存储在/storage/backup/中"
+msgid "Create a tar archive containing all @DISTRONAME@ and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
+msgstr "创建一个包含所有@DISTRONAME@和Kodi配置设置，数据库和缩略图内容的tar归档文件。 备份文件将存储在/storage/backup/中"
 
 msgctxt "#723"
 msgid "Restore a tar archive backup previously created using the backup option above"
@@ -139,18 +139,18 @@ msgstr "恢复先前使用上述备份选项创建的tar归档备份"
 msgctxt "#724"
 msgid ""
 "[COLOR FF00FF00]SOFT RESET[/COLOR]\n"
-"Permanently reset CoreELEC configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
+"Permanently reset @DISTRONAME@ configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
 msgstr ""
 "[COLOR FF00FF00]软重置[/COLOR]\n"
-"将CoreELEC配置永久重置为默认值（也可将Kodi重置为默认值，包括您的媒体库，而不会触及媒体 - 音乐/视频等）"
+"将@DISTRONAME@配置永久重置为默认值（也可将Kodi重置为默认值，包括您的媒体库，而不会触及媒体 - 音乐/视频等）"
 
 msgctxt "#725"
 msgid ""
 "[COLOR FFFF0000]HARD RESET[/COLOR]\n"
-"Permanently reset CoreELEC and Kodi configuration to defaults (everything in your storage partition will be deleted)"
+"Permanently reset @DISTRONAME@ and Kodi configuration to defaults (everything in your storage partition will be deleted)"
 msgstr ""
 "[COLOR FFFF0000]硬重置[/COLOR]\n"
-"将CoreELEC和Kodi配置永久重置为默认值（存储分区中的所有内容都将被删除）"
+"将@DISTRONAME@和Kodi配置永久重置为默认值（存储分区中的所有内容都将被删除）"
 
 msgctxt "#726"
 msgid "Enable or disable support for Wireless (WLAN) networks"
@@ -209,8 +209,8 @@ msgid "Set the password for Samba sharing"
 msgstr "设置Samba共享的密码"
 
 msgctxt "#742"
-msgid "Set to ON to enable the embedded SSH server. The SSH console can be accessed with username 'root' and password 'coreelec'."
-msgstr "设置为ON以启用嵌入式SSH服务器。 SSH控制台可以使用用户名'root'和密码'coreelec'访问。"
+msgid "Set to ON to enable the embedded SSH server. The SSH console can be accessed with username 'root' and password '@ROOT_PASSWORD@'."
+msgstr "设置为ON以启用嵌入式SSH服务器。 SSH控制台可以使用用户名'root'和密码'@ROOT_PASSWORD@'访问。"
 
 msgctxt "#743"
 msgid "Set to ON if you have copied private SSH keys to your HTPC and would like to improve security by disabling SSH username and password authentication."
@@ -229,12 +229,12 @@ msgid "Set the password for SSH"
 msgstr "为SSH设定密码"
 
 msgctxt "#747"
-msgid "Enable a PIN for CoreELEC Settings access"
-msgstr "启用访问CoreELEC设置的PIN码"
+msgid "Enable a PIN for @DISTRONAME@ Settings access"
+msgstr "启用访问@DISTRONAME@设置的PIN码"
 
 msgctxt "#748"
-msgid "Change the PIN Lock for CoreELEC Settings access"
-msgstr "更改访问CoreELEC设置的PIN锁"
+msgid "Change the PIN Lock for @DISTRONAME@ Settings access"
+msgstr "更改访问@DISTRONAME@设置的PIN锁"
 
 msgctxt "#749"
 msgid "Overrride the Wireless Regulatory Domain so radio properties (channels and transmit power) comply with local laws or match the country configuration of your router."
@@ -245,8 +245,8 @@ msgid "750"
 msgstr "750"
 
 msgctxt "#751"
-msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to CoreELEC."
-msgstr "借助OBEX文件传输，您可以将文件（例如电影或图片）通过蓝牙发送至CoreELEC。"
+msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to @DISTRONAME@."
+msgstr "借助OBEX文件传输，您可以将文件（例如电影或图片）通过蓝牙发送至@DISTRONAME@。"
 
 msgctxt "#752"
 msgid "Here you can set the folder location where OBEX file transfer should store incoming files"
@@ -301,8 +301,8 @@ msgid "Checking for a new version will submit the installed Distribution, Projec
 msgstr "检查新版本会将已安装的分发，项目，CPU Arch和版本提交给更新服务器。此数据还用于报告项目的基本统计信息。要在选择退出统计信息报告时继续检查更新，请禁用此选项。"
 
 msgctxt "#773"
-msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the CoreELEC device connection context menu."
-msgstr "设置设备断开连接前的空闲超时（分钟）（默认为 0，表示无超时）。适用于在 CoreELEC 设备连接上下文菜单中激活了 \"启用待机 \"的设备。"
+msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the @DISTRONAME@ device connection context menu."
+msgstr "设置设备断开连接前的空闲超时（分钟）（默认为 0，表示无超时）。适用于在 @DISTRONAME@ 设备连接上下文菜单中激活了 \"启用待机 \"的设备。"
 
 msgctxt "#774"
 msgid "Automatic reconnect previously paired device after booting"
@@ -405,7 +405,7 @@ msgid "Set to ON to enable service"
 msgstr "设置为ON以启用服务"
 
 msgctxt "#910"
-msgid "Set to ON to send invitation to the CoreELEC developers for remote debugging"
+msgid "Set to ON to send invitation to the @DISTRONAME@ developers for remote debugging"
 msgstr "设置为ON以向CoreELEC开发人员发送远程调试邀请"
 
 msgctxt "#911"
@@ -681,8 +681,8 @@ msgid "Edit"
 msgstr "编辑"
 
 msgctxt "#32180"
-msgid "Would you like to update CoreELEC now?"
-msgstr "你想要现在升级CoreELEC吗？"
+msgid "Would you like to update @DISTRONAME@ now?"
+msgstr "你想要现在升级@DISTRONAME@吗？"
 
 msgctxt "#32181"
 msgid "Filename"
@@ -733,12 +733,12 @@ msgid "PIN lock"
 msgstr "PIN锁"
 
 msgctxt "#32193"
-msgid "Enable CoreELEC Settings PIN Lock"
-msgstr "启用CoreELEC设置PIN码锁"
+msgid "Enable @DISTRONAME@ Settings PIN Lock"
+msgstr "启用@DISTRONAME@设置PIN码锁"
 
 msgctxt "#32194"
-msgid "Change CoreELEC Settings PIN Lock"
-msgstr "更改CoreELEC设置PIN锁"
+msgid "Change @DISTRONAME@ Settings PIN Lock"
+msgstr "更改@DISTRONAME@设置PIN锁"
 
 msgctxt "#32196"
 msgid "About"
@@ -857,24 +857,24 @@ msgid "Error - PIN codes did not match!"
 msgstr "错误 - PIN码不匹配！"
 
 msgctxt "#32229"
-msgid "CoreELEC Settings PIN lock not set.[CR][CR]Please try again."
-msgstr "CoreELEC 设置PIN锁未设置。[CR][CR]请重试。"
+msgid "@DISTRONAME@ Settings PIN lock not set.[CR][CR]Please try again."
+msgstr "@DISTRONAME@ 设置PIN锁未设置。[CR][CR]请重试。"
 
 msgctxt "#32230"
-msgid "CoreELEC Settings PIN lock set."
-msgstr "CoreELEC设置PIN锁已设置。"
+msgid "@DISTRONAME@ Settings PIN lock set."
+msgstr "@DISTRONAME@设置PIN锁已设置。"
 
 msgctxt "#32231"
-msgid "Your CoreELEC Settings PIN lock has been set to:"
-msgstr "您的CoreELEC设置PIN锁已设置为："
+msgid "Your @DISTRONAME@ Settings PIN lock has been set to:"
+msgstr "您的@DISTRONAME@设置PIN锁已设置为："
 
 msgctxt "#32232"
 msgid "Error - PIN code not 4 digits!"
 msgstr "错误 - PIN码不是4位数字！"
 
 msgctxt "#32233"
-msgid "CoreELEC Settings Locked[CR]Enter 4 digit PIN"
-msgstr "CoreELEC设置已锁定[CR]输入4位数PIN"
+msgid "@DISTRONAME@ Settings Locked[CR]Enter 4 digit PIN"
+msgstr "@DISTRONAME@设置已锁定[CR]输入4位数PIN"
 
 msgctxt "#32234"
 msgid "Incorrect PIN!"
@@ -889,8 +889,8 @@ msgid "You have entered an incorrect PIN too many times.[CR][CR]You will need to
 msgstr "您输入错误PIN码的次数过多。[CR][CR]您需要等待 5 分钟才能重试。"
 
 msgctxt "#32237"
-msgid "CoreELEC Settings Locked!"
-msgstr "CoreELEC设置已锁定！"
+msgid "@DISTRONAME@ Settings Locked!"
+msgstr "@DISTRONAME@设置已锁定！"
 
 msgctxt "#32238"
 msgid "Time remaining before PIN can be entered: %02d:%02d[CR][CR]Too many previous failed attempts."
@@ -901,32 +901,32 @@ msgid "Wireless Regulatory Domain"
 msgstr "无线监管领域"
 
 msgctxt "#32300"
-msgid "Welcome to CoreELEC"
-msgstr "欢迎来到CoreELEC"
+msgid "Welcome to @DISTRONAME@"
+msgstr "欢迎来到@DISTRONAME@"
 
 msgctxt "#32301"
 msgid "Welcome"
 msgstr "欢迎"
 
 msgctxt "#32302"
-msgid "This wizard will guide you through the process of setting up your new CoreELEC installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > CoreELEC Settings."
-msgstr "该向导将引导您完成设置新的CoreELEC安装过程-设置您的位置，时区并将您连接到互联网。.[CR][CR]这些设置稍后可以通过导航到程序>CoreELEC设置进行更改。"
+msgid "This wizard will guide you through the process of setting up your new @DISTRONAME@ installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > @DISTRONAME@ Settings."
+msgstr "该向导将引导您完成设置新的@DISTRONAME@安装过程-设置您的位置，时区并将您连接到互联网。.[CR][CR]这些设置稍后可以通过导航到程序>@DISTRONAME@设置进行更改。"
 
 msgctxt "#32303"
 msgid "Next"
 msgstr "下一个"
 
 msgctxt "#32304"
-msgid "To be identified easily on the network, your new CoreELEC machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
-msgstr "要在网络上轻松识别，您的新CoreELEC机器需要一个名称。[CR][CR]尝试选择一些有意义的东西 - 比如它所在的房间 - 这样当你在网络上看见它的时候你就能知道它是什么。.[CR][CR]此名称用于配置网络服务，如使用samba进行文件共享。"
+msgid "To be identified easily on the network, your new @DISTRONAME@ machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
+msgstr "要在网络上轻松识别，您的新@DISTRONAME@机器需要一个名称。[CR][CR]尝试选择一些有意义的东西 - 比如它所在的房间 - 这样当你在网络上看见它的时候你就能知道它是什么。.[CR][CR]此名称用于配置网络服务，如使用samba进行文件共享。"
 
 msgctxt "#32305"
 msgid "Networking"
 msgstr "网络"
 
 msgctxt "#32306"
-msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, CoreELEC needs to be connected the Internet.[CR][CR]An Internet connection is also required for CoreELEC to automatically update itself."
-msgstr "为了下载电影和电视节目的背景，横幅和缩略图，以及从YouTube等网站传输在线内容，CoreELEC需要连接互联网。[CR][CR] CoreELEC也需要互联网连接来自动更新。"
+msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, @DISTRONAME@ needs to be connected the Internet.[CR][CR]An Internet connection is also required for @DISTRONAME@ to automatically update itself."
+msgstr "为了下载电影和电视节目的背景，横幅和缩略图，以及从YouTube等网站传输在线内容，@DISTRONAME@需要连接互联网。[CR][CR] @DISTRONAME@也需要互联网连接来自动更新。"
 
 msgctxt "#32307"
 msgid "Previous"
@@ -949,12 +949,12 @@ msgid "Sharing and Remote Access"
 msgstr "共享和远程访问"
 
 msgctxt "#32312"
-msgid "CoreELEC also supports SSH for remote access. This is for advanced users who wish to interact with CoreELEC's underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]coreelec[/COLOR]."
-msgstr "CoreELEC还支持SSH远程访问。这适用于希望与CoreELEC的底层操作系统交互的高级用户。默认用户是[COLOR blue]root[/COLOR]，默认密码是 [COLOR blue]coreelec[/COLOR]。"
+msgid "@DISTRONAME@ also supports SSH for remote access. This is for advanced users who wish to interact with @DISTRONAME@'s underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]@ROOT_PASSWORD@[/COLOR]."
+msgstr "@DISTRONAME@还支持SSH远程访问。这适用于希望与@DISTRONAME@的底层操作系统交互的高级用户。默认用户是[COLOR blue]root[/COLOR]，默认密码是 [COLOR blue]@ROOT_PASSWORD@[/COLOR]。"
 
 msgctxt "#32313"
-msgid "In order to share your files between your computers CoreELEC has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
-msgstr "为了在您的计算机之间共享您的文件CoreELEC已经包含了一个samba服务器。 通过使用Finder或Windows资源管理器以熟悉的方式访问此samba服务器可以集成到您的本地网络中。"
+msgid "In order to share your files between your computers @DISTRONAME@ has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
+msgstr "为了在您的计算机之间共享您的文件@DISTRONAME@已经包含了一个samba服务器。 通过使用Finder或Windows资源管理器以熟悉的方式访问此samba服务器可以集成到您的本地网络中。"
 
 msgctxt "#32316"
 msgid "Configure Services:"
@@ -965,8 +965,8 @@ msgid "Thank you"
 msgstr "谢谢您"
 
 msgctxt "#32318"
-msgid "Your CoreELEC installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]CoreELEC is developed by a dedicated team of developers who work purely in their spare time.[CR][CR]Finally, we hope you enjoy using CoreELEC as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
-msgstr "您的CoreELEC安装现已完成，即将进入Kodi界面，你可以在其中设置媒体库。如需帮助，可访问wiki.kodi.tv获取指南。[CR][CR]CoreELEC由一群专注的开发者团队开发，他们完全利用业余时间投入工作。[CR][CR]最后，希望你享受使用CoreELEC的过程，如同我们享受构建它的过程一样。如果需要更多帮助，你可以在我们的网站上找到支持论坛链接和最新动态。"
+msgid "Your @DISTRONAME@ installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]@DISTRONAME@ is developed by a dedicated team of developers who work purely in their spare time.[CR][CR]Finally, we hope you enjoy using @DISTRONAME@ as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
+msgstr "您的CoreELEC安装现已完成，即将进入Kodi界面，你可以在其中设置媒体库。如需帮助，可访问wiki.kodi.tv获取指南。[CR][CR]@DISTRONAME@由一群专注的开发者团队开发，他们完全利用业余时间投入工作。[CR][CR]最后，希望你享受使用@DISTRONAME@的过程，如同我们享受构建它的过程一样。如果需要更多帮助，你可以在我们的网站上找到支持论坛链接和最新动态。"
 
 msgctxt "#32319"
 msgid "Cron"
@@ -985,8 +985,8 @@ msgid "Reset System Settings to defaults"
 msgstr "将系统设置重置为默认值"
 
 msgctxt "#32325"
-msgid "Reset CoreELEC to defaults"
-msgstr "将CoreELEC重置为默认值"
+msgid "Reset @DISTRONAME@ to defaults"
+msgstr "将@DISTRONAME@重置为默认值"
 
 msgctxt "#32326"
 msgid "Are you sure?"
@@ -1049,8 +1049,8 @@ msgid "Check for updates now:"
 msgstr "现在检查更新："
 
 msgctxt "#32363"
-msgid "CoreELEC"
-msgstr "CoreELEC"
+msgid "@DISTRONAME@"
+msgstr "@DISTRONAME@"
 
 msgctxt "#32364"
 msgid "Update available"
@@ -1165,8 +1165,8 @@ msgid "** SAFE MODE! ** SAFE MODE! ** SAFE MODE! **"
 msgstr "** 安全模式！ ** 安全模式！ ** 安全模式！ **"
 
 msgctxt "#32394"
-msgid "CoreELEC has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://discourse.coreelec.org if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > CoreELEC > System > Submit Log."
-msgstr "由于Kodi频繁崩溃，CoreELEC 已临时进入安全模式。[CR][CR]您现在可以通过启用SSH或Samba调查崩溃原因。[CR][CR]您可以通过 “/storage/.kodi.FAILED”和 Samba “Kodi-Failed” 共享访问您的原始Kodi安装。[CR][CR]重新启动将返回到您的原始Kodi安装。[CR][CR]如需进一步帮助，请访问https://discourse.coreelec.org。在论坛发帖时，请包含崩溃日志链接，您可通过以下路径查看日志：设置 > CoreELEC > 系统 > 提交日志。"
+msgid "@DISTRONAME@ has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://discourse.coreelec.org if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > CoreELEC > System > Submit Log."
+msgstr "由于Kodi频繁崩溃，@DISTRONAME@ 已临时进入安全模式。[CR][CR]您现在可以通过启用SSH或Samba调查崩溃原因。[CR][CR]您可以通过 “/storage/.kodi.FAILED”和 Samba “Kodi-Failed” 共享访问您的原始Kodi安装。[CR][CR]重新启动将返回到您的原始Kodi安装。[CR][CR]如需进一步帮助，请访问https://discourse.coreelec.org。在论坛发帖时，请包含崩溃日志链接，您可通过以下路径查看日志：设置 > CoreELEC > 系统 > 提交日志。"
 
 msgctxt "#32395"
 msgid "Firewall"
@@ -1385,12 +1385,12 @@ msgid "Enable terminal sharing"
 msgstr "启用终端共享"
 
 msgctxt "#33527"
-msgid "Send invitation to CoreELEC developers"
-msgstr "向CoreELEC开发人员发送邀请"
+msgid "Send invitation to @DISTRONAME@ developers"
+msgstr "向@DISTRONAME@开发人员发送邀请"
 
 msgctxt "#33528"
-msgid "Hint: enable this option only when requested by team CoreELEC"
-msgstr "提示：仅当团队请求时才启用此选项CoreELEC"
+msgid "Hint: enable this option only when requested by team @DISTRONAME@"
+msgstr "提示：仅当团队请求时才启用此选项@DISTRONAME@"
 
 msgctxt "#33529"
 msgid "Access control key"
@@ -1399,3 +1399,39 @@ msgstr "访问控制密钥"
 msgctxt "#33530"
 msgid "Connection name"
 msgstr "连接名称"
+
+msgctxt "#32417"
+msgid "CloudDrive2 Reset"
+msgstr "CloudDrive2 重置"
+
+msgctxt "#32418"
+msgid "Reset CloudDrive2"
+msgstr "重置 CloudDrive2"
+
+msgctxt "#32419"
+msgid "永久删除 /storage/Waytech/CloudDrive2 并重启。下次启动时 CloudDrive2 将重新初始化。"
+msgstr "永久删除 /storage/Waytech/CloudDrive2 并重启。下次启动时 CloudDrive2 将重新初始化。"
+
+msgctxt "#32420"
+msgid "删除 CloudDrive2 配置目录并重启？"
+msgstr "删除 CloudDrive2 配置目录并重启？"
+
+msgctxt "#32421"
+msgid "CloudDrive2 配置目录已删除。"
+msgstr "CloudDrive2 配置目录已删除。"
+
+msgctxt "#32422"
+msgid "未找到 CloudDrive2 配置目录。"
+msgstr "未找到 CloudDrive2 配置目录。"
+
+msgctxt "#32423"
+msgid "删除"
+msgstr "删除"
+
+msgctxt "#32424"
+msgid "取消"
+msgstr "取消"
+
+msgctxt "#32425"
+msgid "CloudDrive2 配置目录未删除。"
+msgstr "CloudDrive2 配置目录未删除。"
