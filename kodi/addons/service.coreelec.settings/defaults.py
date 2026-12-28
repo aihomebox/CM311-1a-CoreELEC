@@ -94,7 +94,7 @@ updates = {
     'RPI_FLASHING_TRIGGER': '/storage/.rpi_flash_firmware',
     }
 
-about = {'ENABLED': True}
+about = {'ENABLED': False}
 
 hardware = {'ENABLED': True}
 
