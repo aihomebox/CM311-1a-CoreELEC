@@ -1409,29 +1409,29 @@ msgid "Reset CloudDrive2"
 msgstr "重置 CloudDrive2"
 
 msgctxt "#32419"
-msgid "永久删除 /storage/Waytech/CloudDrive2 并重启。下次启动时 CloudDrive2 将重新初始化。"
+msgid "Permanently delete /storage/Waytech/CloudDrive2 and reboot. CloudDrive2 will be initialized again on next start."
 msgstr "永久删除 /storage/Waytech/CloudDrive2 并重启。下次启动时 CloudDrive2 将重新初始化。"
 
 msgctxt "#32420"
-msgid "删除 CloudDrive2 配置目录并重启？"
+msgid "Delete the CloudDrive2 configuration directory and reboot?"
 msgstr "删除 CloudDrive2 配置目录并重启？"
 
 msgctxt "#32421"
-msgid "CloudDrive2 配置目录已删除。"
+msgid "CloudDrive2 configuration directory has been deleted."
 msgstr "CloudDrive2 配置目录已删除。"
 
 msgctxt "#32422"
-msgid "未找到 CloudDrive2 配置目录。"
+msgid "CloudDrive2 configuration directory was not found."
 msgstr "未找到 CloudDrive2 配置目录。"
 
 msgctxt "#32423"
-msgid "删除"
+msgid "Delete"
 msgstr "删除"
 
 msgctxt "#32424"
-msgid "取消"
+msgid "Cancel"
 msgstr "取消"
 
 msgctxt "#32425"
-msgid "CloudDrive2 配置目录未删除。"
+msgid "CloudDrive2 configuration directory was not deleted."
 msgstr "CloudDrive2 配置目录未删除。"
